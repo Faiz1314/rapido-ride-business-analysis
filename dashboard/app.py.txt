@@ -1,0 +1,19 @@
+import streamlit as st
+import pandas as pd
+from src.data_cleaning import clean_data
+from src.feature_engineering import add_features
+from src.insights import peak_hours, top_routes
+
+st.set_page_config(page_title="Rapido Dashboard")
+
+df = pd.read_csv("data/rapido_rides.csv")
+df = clean_data(df)
+df = add_features(df)
+
+st.title("Rapido Ride Business Analysis")
+
+st.metric("Total Rides", df.shape[0])
+st.metric("Total Revenue", int(df['fare'].sum()))
+
+st.bar_chart(peak_hours(df))
+st.dataframe(top_routes(df).head())

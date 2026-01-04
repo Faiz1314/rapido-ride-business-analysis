@@ -1,0 +1,5 @@
+ride_id,pickup,dropoff,fare,distance_km,duration_min,ride_time
+1,BTM,Indiranagar,180,6.2,18,2024-01-01 09:15
+2,Whitefield,MG Road,320,12.4,35,2024-01-01 19:30
+3,Electronic City,HSR,210,8.1,22,2024-01-02 10:10
+4,Marathahalli,Silk Board,250,9.5,28,2024-01-02 18:45

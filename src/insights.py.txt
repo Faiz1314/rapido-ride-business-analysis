@@ -1,0 +1,5 @@
+def peak_hours(df):
+    return df.groupby('hour')['ride_id'].count().sort_values(ascending=False)
+
+def top_routes(df):
+    return df.groupby(['pickup','dropoff'])['fare'].sum().sort_values(ascending=False)

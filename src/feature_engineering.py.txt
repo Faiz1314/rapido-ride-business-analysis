@@ -1,0 +1,4 @@
+def add_features(df):
+    df['hour'] = df['ride_time'].dt.hour
+    df['revenue_per_km'] = df['fare'] / df['distance_km']
+    return df
